@@ -45,6 +45,12 @@ Time was measured by running each part n times and finding the average result. T
 | [2016](#2016) | **14**/50 |
 | [2015](#2015) | **10**/50 |
 
+### 2026
+
+| #   |  Day | Problem                                           | Init, ms. | Part 1 time, ms. | Part 2 time, ms. | Code                                                                                              |
+| --- | ---: | ------------------------------------------------- | --------: | ---------------: | ---------------: | ------------------------------------------------------------------------------------------------- |
+| 🟩   |   01 | [Dusty Shed](https://adventofcode.com/2026/day/1) |     0.015 |            0.001 |            0.001 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day01.cs) |
+
 ### 2025
 
 | #   |  Day | Problem                                                     | Part 1 time, ms. | Part 2 time, ms. | Code                                                                                              |
