@@ -32,8 +32,8 @@ Time was measured by running each part n times and finding the average result. T
 ## Events
 | Year          |         ⭐ |
 | ------------- | --------: |
-| Total         |   **234** |
-| [2026](#2026) | **02**/02 |
+| Total         |   **236** |
+| [2026](#2026) | **04**/02 |
 | [2025](#2025) | **24**/24 |
 | [2024](#2024) | **50**/50 |
 | [2023](#2023) | **08**/50 |
@@ -48,9 +48,10 @@ Time was measured by running each part n times and finding the average result. T
 
 ### 2026
 
-| #   |  Day | Problem                                           | Init, ms. | Part 1 time, ms. | Part 2 time, ms. | Code                                                                                              |
-| --- | ---: | ------------------------------------------------- | --------: | ---------------: | ---------------: | ------------------------------------------------------------------------------------------------- |
-| 🟩   |   01 | [Dusty Shed](https://adventofcode.com/2026/day/1) |     0.015 |            0.001 |            0.001 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day01.cs) |
+| #   |  Day | Problem                                                     | Init, ms. | Part 1 time, ms. | Part 2 time, ms. | Code                                                                                              |
+| --- | ---: | ----------------------------------------------------------- | --------: | ---------------: | ---------------: | ------------------------------------------------------------------------------------------------- |
+| 🟩   |   01 | [Dusty Shed](https://adventofcode.com/2026/day/1)           |     0.015 |            0.001 |            0.001 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day01.cs) |
+| 🟩   |   02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) |     0.029 |            0.003 |            0.000 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day02.cs) |
 
 ### 2025
 
