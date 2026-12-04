@@ -36,7 +36,7 @@ public record PuzzleStatistic<TAnswer> : IPuzzleStatistic
             sum += t;
 
         var mean = sum / times95.Length;
-        var median = Percentile(times95, 0.5);
+        var median = Percentile(span, 0.5);
 
         sum = 0;
         foreach (var t in times95)
