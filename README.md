@@ -32,8 +32,8 @@ Time was measured by running each part n times and finding the average result. T
 ## Events
 | Year          |         ⭐ |
 | ------------- | --------: |
-| Total         |   **240** |
-| [2026](#2026) | **08**/08 |
+| Total         |   **242** |
+| [2026](#2026) | **10**/10 |
 | [2025](#2025) | **24**/24 |
 | [2024](#2024) | **50**/50 |
 | [2023](#2023) | **08**/50 |
@@ -54,6 +54,7 @@ Time was measured by running each part n times and finding the average result. T
 | 🟩   |   02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) |     0.029 |            0.003 |            0.000 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day02.cs) |
 | 🟩   |   03 | [Foggy Forest](https://adventofcode.com/2026/day/3)         |     0.146 |            0.265 |            1.175 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day03.cs) |
 | 🟩   |   04 | [Perilous Pier](https://adventofcode.com/2026/day/4)        |     0.000 |            0.100 |            0.189 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day04.cs) |
+| 🟩   |   05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     |     0.000 |            0.002 |            0.321 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day05.cs) |
 
 ### 2025
 
