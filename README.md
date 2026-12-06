@@ -55,6 +55,7 @@ Time was measured by running each part n times and finding the average result. T
 | 🟩   |   03 | [Foggy Forest](https://adventofcode.com/2026/day/3)         |     0.146 |            0.265 |            1.175 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day03.cs) |
 | 🟩   |   04 | [Perilous Pier](https://adventofcode.com/2026/day/4)        |     0.000 |            0.100 |            0.189 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day04.cs) |
 | 🟩   |   05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     |     0.000 |            0.002 |            0.321 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day05.cs) |
+| 🟨   |   06 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    |     0.126 |            0.061 |            0.102 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day06.cs) |
 
 ### 2025
 
