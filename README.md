@@ -32,8 +32,8 @@ Time was measured by running each part n times and finding the average result. T
 ## Events
 | Year          |         ⭐ |
 | ------------- | --------: |
-| Total         |   **248** |
-| [2026](#2026) | **14**/16 |
+| Total         |   **250** |
+| [2026](#2026) | **16**/20 |
 | [2025](#2025) | **24**/24 |
 | [2024](#2024) | **50**/50 |
 | [2023](#2023) | **08**/50 |
@@ -58,6 +58,8 @@ Time was measured by running each part n times and finding the average result. T
 | 🟨   |   06 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    |     0.126 |            0.061 |            0.102 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day06.cs) |
 | 🟥   |   07 | [Lava Flows](https://adventofcode.com/2026/day/7)           |           |                  |                  |                                                                                                   |
 | 🟩   |   08 | [Word Pass](https://adventofcode.com/2026/day/8)            |     0.000 |            0.001 |            0.002 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day08.cs) |
+|     |   09 | [Lava Flows](https://adventofcode.com/2026/day/9)           |           |                  |                  |                                                                                                   |
+| 🟨   |   10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         |     0.022 |            0.055 |          238.013 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day10.cs) |
 
 ### 2025
 

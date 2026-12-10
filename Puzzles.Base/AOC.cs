@@ -8,6 +8,7 @@ public static class AOC
     public const double PI2 = Math.PI * 2;
     public const double HALF_PI = Math.PI / 2;
     public const string NO_ANSWER = "NO ANSWER";
+    public const int NOT_FOUND = -1;
 
     #endregion
 

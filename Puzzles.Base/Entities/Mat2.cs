@@ -69,6 +69,20 @@ public class Mat2<T> : IEnumerable<T>
         return buffer;
     }
 
+    public IEnumerable<int> FindAll(T target)
+    {
+        for (int i = 0; i < Data.Length; i++)
+            if (Data[i]?.Equals(target) == true)
+                yield return i;
+    }
+
+    public IEnumerable<int> FindAll(Predicate<T> predicate)
+    {
+        for (int i = 0; i < Data.Length; i++)
+            if (predicate(Data[i]))
+                yield return i;
+    }
+
     public Mat2<T> Copy()
     {
         var buffer = new T[Data.Length];
