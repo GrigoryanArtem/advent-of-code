@@ -1,19 +1,54 @@
 ﻿namespace Puzzles.Runner._2026;
 
 using Mat32 = Mat2<int>;
+using Mat32U = Mat2<uint>;
 using Mat8 = Mat2<char>;
 
 [Puzzle("Icy Expanse", 10, 2026)]
 public class Day10(ILinesInputReader input) : IPuzzleSolver
 {
-    private const char SHELTERS = 'S';
-    private const char ROBOTS = '@';
-    private const char CRYSTALS = '#';
+    private const char SHELTER = 'S';
+    private const char ROBOT = '@';
+    private const char CRYSTAL = '#';
 
-    private Mat8[] _maps = [];
+    private record Atlas 
+    {
+        public Atlas(Mat8 map)
+        {
+            Map = map;
+            Positions = map.CreateBuffer(-1);
+            Id = Mat32U.Empty(map.Columns, map.Rows);
 
-    public void Init() 
-        => _maps = [..GetMapsData()];
+            Radix = 1U;
+            for (int i = 0; i < map.Data.Length; i++)
+            {
+                if (map[i] != CRYSTAL)
+                {
+                    Id[i] = Radix;
+                    Positions[Radix] = i;
+
+                    Radix += 1;
+                }
+            }
+
+            Transitions = [.. map.Directions.Select(d => Enumerable.Range(0, map.Data.Length)
+                    .Select(pos => map[pos] == CRYSTAL ? pos : map[pos + d] != CRYSTAL ? pos + d : pos)
+                    .ToArray())];
+        }
+
+        public Mat8 Map { get; }
+        public Mat32U Id { get; }
+
+        public int[] Positions { get; }
+        public int[][] Transitions { get; }
+
+        public uint Radix { get; }
+    }
+
+    private Atlas[] _atlases = [];    
+
+    public void Init()
+        => _atlases = [..GetMapsData().Select(m => new Atlas(m))];    
 
     private IEnumerable<Mat8> GetMapsData()
     {
@@ -38,32 +73,34 @@ public class Day10(ILinesInputReader input) : IPuzzleSolver
     }
 
     public string SolvePart1()
-        => _maps.Mul(FindPathIndependently).ToString();    
+        => _atlases.Mul(FindPathIndependently).ToString();    
 
     public string SolvePart2()
-        => _maps.Mul(FindPathDependently).ToString();
+        => _atlases.Mul(FindPathDependently).ToString();
 
-    private int FindPathIndependently(Mat8 map)
+    private int FindPathIndependently(Atlas atlas)
     {
-        var dmap = BuildDMap(map, SHELTERS);
-        return map.FindAll(ROBOTS).Sum(x => dmap[x]);
+        var dmap = BuildDMap(atlas.Map, SHELTER);
+        return atlas.Map.FindAll(ROBOT).Sum(x => dmap[x]);
     }
 
-    private int FindPathDependently(Mat8 map)
+    private int FindPathDependently(Atlas atlas)
     {
-        var dmap = BuildDMap(map, SHELTERS);
+        var map = atlas.Map;
+        var dmap = BuildDMap(map, SHELTER);
 
-        var queue = new PriorityQueue<int[], int>();
-        var set = new HashSet<string>();
+        var queue = new PriorityQueue<UInt128, int>();
+        var set = new HashSet<UInt128>();
 
-        var startState = map.FindAll(ROBOTS).ToArray();
+        var state = map.FindAll(ROBOT).ToArray();
+        Span<int> next = stackalloc int[state.Length];
 
-        queue.Enqueue(startState, H(dmap, startState));
-        while(queue.TryDequeue(out var state, out var h)){
-            var hash = CreateHash(state);
-
-            if (set.Contains(hash))
+        queue.Enqueue(S2P(atlas, state), H(dmap, state));
+        while(queue.TryDequeue(out var pack, out var h)){            
+            if (!set.Add(pack))
                 continue;
+
+            P2S(atlas, pack, state);
 
             var md = H(dmap, state);
             var dist = h - md;
@@ -71,13 +108,13 @@ public class Day10(ILinesInputReader input) : IPuzzleSolver
             if (md == 0)            
                 return dist;
 
-            set.Add(hash);
-            foreach (var dir in map.Directions)
-            {
-                var next = state.Select(p => map[p + dir] != CRYSTALS ? p + dir : p).ToArray();
+            foreach (var transition in atlas.Transitions)
+            {                
+                Move(transition, state, next);
+                var nextPack = S2P(atlas, next);
 
-                if (!set.Contains(CreateHash(next)))                
-                    queue.Enqueue(next, dist + 1 + H(dmap, next));                
+                if (!set.Contains(nextPack))                
+                    queue.Enqueue(nextPack, dist + 1 + H(dmap, next));                
             }
         }        
         
@@ -85,15 +122,43 @@ public class Day10(ILinesInputReader input) : IPuzzleSolver
         return AOC.NOT_FOUND;
     }
 
-    private static int H(Mat32 dMap, int[] state)
-        => state.Max(x => dMap[x]);
+    private static void Move(int[] transition, ReadOnlySpan<int> state, Span<int> next)
+    {
+        for(int i = 0; i < state.Length; i++)
+            next[i] = transition[state[i]];
+    }
 
-    private static string CreateHash(int[] hash)
-        => String.Join(',', hash);
+    private static int H(Mat32 dMap, ReadOnlySpan<int> state)
+    {
+        var max = dMap[state[0]];
+        for (int i = 1; i < state.Length; i++)
+            max = Math.Max(max, dMap[state[i]]);
+
+        return max;
+    }        
+
+    private static UInt128 S2P(Atlas atlas, ReadOnlySpan<int> state)
+    {        
+        UInt128 pack = 0;
+
+        foreach (var pos in state)
+            pack = pack * atlas.Radix + atlas.Id[pos];
+
+        return pack;
+    }
+
+    private static void P2S(Atlas atlas, UInt128 pack, Span<int> state)
+    {        
+        for(int i = state.Length - 1; i >= 0; i--)
+        {
+            state[i] = atlas.Positions[(int)(pack % atlas.Radix)];
+            pack /= atlas.Radix;
+        }        
+    }
 
     private Mat32 BuildDMap(Mat8 map, char target)
     {
-        var distances = Mat2<int>.Empty(map.Columns, map.Rows);
+        var distances = Mat32.Empty(map.Columns, map.Rows);
         Array.Fill(distances.Data, -1);
 
         Span<int> queue = stackalloc int[map.Data.Length];
@@ -117,7 +182,7 @@ public class Day10(ILinesInputReader input) : IPuzzleSolver
                 var next = pos + d;
                 var val = map[next];
 
-                if (val == CRYSTALS || distances[next] >= 0)
+                if (val == CRYSTAL || distances[next] >= 0)
                     continue;
 
                 distances[next] = distance + 1;

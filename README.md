@@ -59,7 +59,7 @@ Time was measured by running each part n times and finding the average result. T
 | 🟥   |   07 | [Lava Flows](https://adventofcode.com/2026/day/7)           |           |                  |                  |                                                                                                   |
 | 🟩   |   08 | [Word Pass](https://adventofcode.com/2026/day/8)            |     0.000 |            0.001 |            0.002 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day08.cs) |
 |     |   09 | [Lava Flows](https://adventofcode.com/2026/day/9)           |           |                  |                  |                                                                                                   |
-| 🟨   |   10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         |     0.022 |            0.055 |          238.013 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day10.cs) |
+| 🟨   |   10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         |     0.071 |            0.055 |           53.434 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day10.cs) |
 
 ### 2025
 
