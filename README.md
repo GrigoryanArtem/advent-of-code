@@ -32,8 +32,8 @@ Time was measured by running each part n times and finding the average result. T
 ## Events
 | Year          |         ⭐ |
 | ------------- | --------: |
-| Total         |   **252** |
-| [2026](#2026) | **18**/22 |
+| Total         |   **254** |
+| [2026](#2026) | **20**/24 |
 | [2025](#2025) | **24**/24 |
 | [2024](#2024) | **50**/50 |
 | [2023](#2023) | **08**/50 |
