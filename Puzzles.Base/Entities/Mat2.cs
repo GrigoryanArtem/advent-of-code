@@ -46,6 +46,7 @@ public class Mat2<T> : IEnumerable<T>
     public T[] Data { get; }
 
     public int[] Directions { get; }
+    public int DdxCount => Directions.Length;
 
     public int InvDdx(int ddx)
         => (ddx + 2) % Directions.Length;

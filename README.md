@@ -48,19 +48,20 @@ Time was measured by running each part n times and finding the average result. T
 
 ### 2026
 
-| #   |  Day | Problem                                                     | Init, ms. | Part 1 time, ms. | Part 2 time, ms. | Code                                                                                              |
-| --- | ---: | ----------------------------------------------------------- | --------: | ---------------: | ---------------: | ------------------------------------------------------------------------------------------------- |
-| 🟩   |   01 | [Dusty Shed](https://adventofcode.com/2026/day/1)           |     0.015 |            0.001 |            0.001 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day01.cs) |
-| 🟩   |   02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) |     0.029 |            0.003 |            0.000 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day02.cs) |
-| 🟩   |   03 | [Foggy Forest](https://adventofcode.com/2026/day/3)         |     0.146 |            0.265 |            1.175 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day03.cs) |
-| 🟩   |   04 | [Perilous Pier](https://adventofcode.com/2026/day/4)        |     0.000 |            0.100 |            0.189 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day04.cs) |
-| 🟩   |   05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     |     0.000 |            0.002 |            0.321 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day05.cs) |
-| 🟨   |   06 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    |     0.126 |            0.061 |            0.102 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day06.cs) |
-|     |   07 | [Lava Flows](https://adventofcode.com/2026/day/7)           |           |                  |                  |                                                                                                   |
-| 🟩   |   08 | [Word Pass](https://adventofcode.com/2026/day/8)            |     0.000 |            0.001 |            0.002 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day08.cs) |
-|     |   09 | [Lava Flows](https://adventofcode.com/2026/day/9)           |           |                  |                  |                                                                                                   |
-| 🟨   |   10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         |     0.071 |            0.055 |           53.434 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day10.cs) |
-| 🟨   |   11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) |     0.023 |            0.001 |           14.828 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day11.cs) |
+| #   |  Day | Problem                                                       | Init, ms. | Part 1 time, ms. | Part 2 time, ms. | Code                                                                                              |
+| --- | ---: | ------------------------------------------------------------- | --------: | ---------------: | ---------------: | ------------------------------------------------------------------------------------------------- |
+| 🟩   |   01 | [Dusty Shed](https://adventofcode.com/2026/day/1)             |     0.015 |            0.001 |            0.001 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day01.cs) |
+| 🟩   |   02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2)   |     0.029 |            0.003 |            0.000 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day02.cs) |
+| 🟩   |   03 | [Foggy Forest](https://adventofcode.com/2026/day/3)           |     0.146 |            0.265 |            1.175 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day03.cs) |
+| 🟩   |   04 | [Perilous Pier](https://adventofcode.com/2026/day/4)          |     0.000 |            0.100 |            0.189 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day04.cs) |
+| 🟩   |   05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)       |     0.000 |            0.002 |            0.321 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day05.cs) |
+| 🟨   |   06 | [Obscured Airfield](https://adventofcode.com/2026/day/6)      |     0.126 |            0.061 |            0.102 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day06.cs) |
+| 🟥   |   07 | [Lava Flows](https://adventofcode.com/2026/day/7)             |           |                  |                  |                                                                                                   |
+| 🟩   |   08 | [Word Pass](https://adventofcode.com/2026/day/8)              |     0.000 |            0.001 |            0.002 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day08.cs) |
+| 🟥   |   09 | [Lava Flows](https://adventofcode.com/2026/day/9)             |           |                  |                  |                                                                                                   |
+| 🟨   |   10 | [Icy Expanse](https://adventofcode.com/2026/day/10)           |     0.071 |            0.055 |           53.434 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day10.cs) |
+| 🟨   |   11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11)   |     0.023 |            0.001 |           14.828 | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day11.cs) |
+| 🟨   |   12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) |     0.067 |          267.834 |                - | [Code](https://github.com/GrigoryanArtem/advent-of-code/blob/master/Puzzles.Runner/2026/Day12.cs) |
 
 ### 2025
 
